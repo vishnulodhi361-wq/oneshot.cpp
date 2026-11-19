@@ -19,13 +19,18 @@
 
         cout<<this->name<<" "<<this->run<<" "<<this->avg<<endl;
     }
+    int matches(){
+        return run/avg;
+    }
     };
 
     int main(){
-        creckter c1(" virat", 100 , 50.5);
-        creckter c2( 200, " rohit", 60.5);
+        creckter c1(" virat", 25000 , 50.5);
+        creckter c2( 18000, " rohit", 60.5);
 
         c1.print();
         c2.print();
+        cout<<c1.matches()<<endl;
+        cout<<c2.matches()<<endl;
         return 0;
     }
